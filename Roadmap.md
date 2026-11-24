@@ -1,1 +1,1 @@
-[[text](https://github.com/Lio-S/lidar/blob/main/meta/ROADMAP.md)]
+https://github.com/Lio-S/lidar/blob/main/meta/ROADMAP.md
